@@ -1,0 +1,50 @@
+{
+  "users": {
+    "student": {
+      "username": "student",
+      "password": "student",
+      "role": "student",
+      "name": "Jack Doe",
+      "avatar": "JD",
+      "attendance": "98.2%",
+      "gpa": "3.92",
+      "citizenship": "Excellent"
+    },
+    "parent": {
+      "username": "parent",
+      "password": "parent",
+      "role": "parent",
+      "name": "Michelle Doe",
+      "avatar": "MD",
+      "attendance": "95.8%",
+      "gpa": "3.82",
+      "citizenship": "Good"
+    }
+  },
+  "grades": {
+    "student": [
+      { "subject": "AP Calculus BC", "grade": "A", "percent": "96.2%", "comment": "Exceptional mathematical logic and rigor." },
+      { "subject": "AP Computer Science A", "grade": "A", "percent": "98.5%", "comment": "Superb abstract thinking and algorithmic coding." },
+      { "subject": "AP Physics 1", "grade": "B+", "percent": "89.4%", "comment": "Strong mechanics foundation; continues to develop lab reports." },
+      { "subject": "English Literature & Composition", "grade": "A-", "percent": "91.0%", "comment": "Insightful essay thesis layouts; detailed rhetoric reviews." }
+    ],
+    "parent": [
+      { "subject": "Honors World History", "grade": "A", "percent": "95.0%", "comment": "Brilliant understanding of post-war socioeconomic changes." },
+      { "subject": "Advanced Science Seminar", "grade": "A", "percent": "96.8%", "comment": "Excellent presentation skill on renewable battery tech." },
+      { "subject": "Algebra II & Trigonometry", "grade": "B+", "percent": "89.2%", "comment": "Consistent homework records; excels in trigonometric graphs." },
+      { "subject": "Visual Arts Workshop", "grade": "A", "percent": "97.2%", "comment": "Stunning painting portfolio submissions." }
+    ]
+  },
+  "billing": {
+    "student": {
+      "outstanding": 120.00,
+      "details": "This includes lab materials surcharge and athletics Falcon team uniform deposits."
+    },
+    "parent": {
+      "outstanding": 450.00,
+      "details": "This includes lab materials surcharge and athletics Falcon team uniform deposits."
+    }
+  },
+  "inquiries": [],
+  "payments": []
+}

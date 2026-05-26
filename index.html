@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Malik Computer Center</title>
+    <meta name="description" content="Premium school website for Malik Computer Center with modern design, tuition calculator, and gallery.">
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">Malik Computer Center</div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#tuition">Tuition</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-toggle" id="nav-toggle">&#9776;</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <img src="assets/hero_campus.png" alt="Campus" class="hero-image" />
+        <div class="hero-overlay">
+            <h1>Welcome to Malik Computer Center</h1>
+            <p>Where tomorrow's leaders are shaped today.</p>
+            <a href="#tuition" class="btn-primary">Calculate Tuition</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <h2>About Us</h2>
+        <p>Horizon Academy is an elite institution dedicated to fostering excellence in academics, arts, and athletics. Our state‑of‑the‑art facilities and world‑class faculty empower students to achieve their fullest potential.</p>
+        <img src="assets/principal.png" alt="Principal" class="principal-photo" />
+        <p class="principal-name">Dr. Maya Patel – Principal</p>
+    </section>
+
+    <!-- Tuition Calculator -->
+    <section id="tuition" class="calculator-section">
+        <h2>Tuition Calculator</h2>
+        <div class="calculator-card">
+            <label for="semesters">Number of Semesters:</label>
+            <input type="number" id="semesters" min="1" value="1" />
+            <label for="feePerSemester">Fee per Semester (₹):</label>
+            <input type="number" id="feePerSemester" min="0" value="50000" />
+            <label for="discount">Discount (%):</label>
+            <input type="number" id="discount" min="0" max="100" value="0" />
+            <button id="calcBtn" class="btn-primary">Calculate</button>
+            <p id="totalResult" class="result"></p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <h2>Campus Gallery</h2>
+        <div class="gallery-grid">
+            <a href="assets/gallery/gallery-1.png" target="_blank"><img src="assets/gallery/gallery-1.png" alt="Library" /></a>
+            <a href="assets/gallery/gallery-2.png" target="_blank"><img src="assets/gallery/gallery-2.png" alt="Science Lab" /></a>
+            <a href="assets/gallery/gallery-3.png" target="_blank"><img src="assets/gallery/gallery-3.png" alt="Sports Field" /></a>
+            <a href="assets/gallery/gallery-4.png" target="_blank"><img src="assets/gallery/gallery-4.png" alt="Arts Studio" /></a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2>Contact Us</h2>
+        <form class="contact-form" onsubmit="return false;">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea placeholder="Your Message" rows="4" required></textarea>
+            <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+<div class="contact-info">
+  <p>Phone: 9927572668</p>
+  <p>Address: Daurala, Meerut</p>
+</div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Malik Computer Center. All rights reserved.</p>
+    </footer>
+</body>
+</html>
